@@ -58,7 +58,7 @@ def main() -> None:
         "CouponFrequency", 
         options=[1, 2, 4], 
         index=1, 
-        format_func=lambda x: {1: "Annual (1)", 2: "Semi-Annual (2)", 4. "Quarterly (4)"}[x], 
+        format_func=lambda x: {1: "Annual (1)", 2: "Semi-Annual (2)", 4: "Quarterly (4)"}[x], 
     )
     day_count_str= st.sidebar.selectbox(
         "Day Count Convention", 
