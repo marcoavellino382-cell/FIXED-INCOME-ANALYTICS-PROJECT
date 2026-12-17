@@ -1,0 +1,42 @@
+# Virtual Enviroments
+.venv/
+venv/
+env/
+ENV/ 
+
+# Python Bytecode & Caches 
+__pycache__/ 
+*.py[cod]
+*.so
+.Python
+
+# Packaging & Distribution 
+build/ 
+dist/ 
+*.egg-info/
+.eggs/ 
+
+# Testing & Linting Caches 
+.pytest_cache/ 
+.mypy_cache/ 
+.ruff_cache/ 
+.coverage
+htmlcov/ 
+
+#Jupyter Notebooks 
+.ipynb_checkpoints/ 
+
+# IDE & Editor Settings 
+.vscode/ 
+.idea/ 
+
+# OS Specific Files (macOS & Windows) 
+.DS_Store
+.AppleDouble 
+.LS0verride
+Thumbs.db 
+Desktop.ini 
+
+# Environment Variables & Secrets 
+.env 
+.env.local 
